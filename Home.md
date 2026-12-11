@@ -6,5 +6,4 @@ El Ouarrad Mariam p2102825
 Yagbasan Aleyna p1908500
 Colmek Esra p2103289
 
-### Page Web du projet
-[[text](https://esrapido.github.io/iceberg-islamophobie/)](https://esrapido.github.io/iceberg-islamophobie/)
+### [Page Web du projet](https://esrapido.github.io/iceberg-islamophobie/)
